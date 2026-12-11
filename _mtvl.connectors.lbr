@@ -6,7 +6,7 @@
 <setting alwaysvectorfont="no"/>
 <setting verticaltext="up"/>
 </settings>
-<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="yes" altdistance="0.025" altunitdist="inch" altunit="inch"/>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
 <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="2" name="Route2" color="1" fill="3" visible="yes" active="yes"/>
@@ -12284,6 +12284,109 @@ https://datasheet.lcsc.com/lcsc/2002271742_XKB-Connectivity-DC-022B-2-0_C319097.
 <wire x1="-5.08" y1="-5.9436" x2="15.24" y2="-5.9436" width="0" layer="49" style="dashdot"/>
 <text x="-2.54" y="0" size="1.778" layer="25" rot="R90" align="bottom-center">&gt;NAME</text>
 </package>
+<package name="DG306-5.0-08P">
+<description>&lt;b&gt;DG306 Series Screw Terminal 8 PIN&lt;/b&gt;&lt;p&gt;</description>
+<wire x1="-19.9" y1="4.5" x2="20.1" y2="4.5" width="0.127" layer="21"/>
+<wire x1="20.1" y1="-3.1" x2="-19.9" y2="-3.1" width="0.127" layer="21"/>
+<wire x1="1.19" y1="-0.75" x2="3.19" y2="1.25" width="0.127" layer="51"/>
+<wire x1="1.79" y1="-1.25" x2="3.79" y2="0.75" width="0.127" layer="51"/>
+<wire x1="6.29" y1="-0.75" x2="8.29" y2="1.25" width="0.127" layer="51"/>
+<wire x1="6.79" y1="-1.25" x2="8.79" y2="0.75" width="0.127" layer="51"/>
+<wire x1="-20.16" y1="2.5" x2="19.94" y2="2.5" width="0.127" layer="51"/>
+<wire x1="20.1" y1="-2.5" x2="-19.86" y2="-2.5" width="0.127" layer="51"/>
+<wire x1="4.8" y1="1.8" x2="5.2" y2="1.8" width="0.127" layer="51"/>
+<wire x1="5.2" y1="1.8" x2="5.2" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="5.2" y1="-1.8" x2="4.8" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="4.8" y1="-1.8" x2="4.8" y2="1.8" width="0.127" layer="51"/>
+<circle x="2.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="2.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<circle x="7.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="7.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<circle x="2.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="7.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<pad name="1" x="-17.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="2" x="-12.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<text x="-20.16" y="5" size="1.27" layer="25" ratio="18">&gt;NAME</text>
+<text x="-20.16" y="-5" size="1.27" layer="27" ratio="18">&gt;VALUE</text>
+<pad name="3" x="-7.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="4" x="-2.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="5" x="2.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="6" x="7.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="7" x="12.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<pad name="8" x="17.5" y="0" drill="1.1" diameter="2.54" shape="square" rot="R90"/>
+<wire x1="-19.9" y1="-3.1" x2="-19.9" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-19.9" y1="2.5" x2="-19.9" y2="3" width="0.127" layer="21"/>
+<wire x1="-19.9" y1="3" x2="-19.9" y2="4.5" width="0.127" layer="21"/>
+<wire x1="-19.9" y1="2.5" x2="-20.66" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-20.66" y1="2.5" x2="-20.66" y2="3" width="0.127" layer="21"/>
+<wire x1="-20.66" y1="3" x2="-19.9" y2="3" width="0.127" layer="21"/>
+<wire x1="-5.2" y1="1.8" x2="-4.8" y2="1.8" width="0.127" layer="51"/>
+<wire x1="-4.8" y1="1.8" x2="-4.8" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="-4.8" y1="-1.8" x2="-5.2" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="-5.2" y1="-1.8" x2="-5.2" y2="1.8" width="0.127" layer="51"/>
+<wire x1="-15.2" y1="1.8" x2="-14.8" y2="1.8" width="0.127" layer="51"/>
+<wire x1="-14.8" y1="1.8" x2="-14.8" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="-14.8" y1="-1.8" x2="-15.2" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="-15.2" y1="-1.8" x2="-15.2" y2="1.8" width="0.127" layer="51"/>
+<wire x1="14.8" y1="1.8" x2="15.2" y2="1.8" width="0.127" layer="51"/>
+<wire x1="15.2" y1="1.8" x2="15.2" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="15.2" y1="-1.8" x2="14.8" y2="-1.8" width="0.127" layer="51"/>
+<wire x1="14.8" y1="-1.8" x2="14.8" y2="1.8" width="0.127" layer="51"/>
+<circle x="-2.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="-7.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="-12.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="-17.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="12.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<circle x="17.5" y="3.2" radius="0.5" width="0.127" layer="51"/>
+<wire x1="-3.81" y1="-0.75" x2="-1.81" y2="1.25" width="0.127" layer="51"/>
+<wire x1="-3.21" y1="-1.25" x2="-1.21" y2="0.75" width="0.127" layer="51"/>
+<circle x="-2.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="-2.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="-8.81" y1="-0.75" x2="-6.81" y2="1.25" width="0.127" layer="51"/>
+<wire x1="-8.21" y1="-1.25" x2="-6.21" y2="0.75" width="0.127" layer="51"/>
+<circle x="-7.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="-7.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="-13.81" y1="-0.75" x2="-11.81" y2="1.25" width="0.127" layer="51"/>
+<wire x1="-13.21" y1="-1.25" x2="-11.21" y2="0.75" width="0.127" layer="51"/>
+<circle x="-12.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="-12.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="-18.81" y1="-0.75" x2="-16.81" y2="1.25" width="0.127" layer="51"/>
+<wire x1="-18.21" y1="-1.25" x2="-16.21" y2="0.75" width="0.127" layer="51"/>
+<circle x="-17.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="-17.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="11.29" y1="-0.75" x2="13.29" y2="1.25" width="0.127" layer="51"/>
+<wire x1="11.79" y1="-1.25" x2="13.79" y2="0.75" width="0.127" layer="51"/>
+<circle x="12.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="12.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="16.29" y1="-0.75" x2="18.29" y2="1.25" width="0.127" layer="51"/>
+<wire x1="16.79" y1="-1.25" x2="18.79" y2="0.75" width="0.127" layer="51"/>
+<circle x="17.5" y="0" radius="1.5" width="0.127" layer="51"/>
+<circle x="17.5" y="0" radius="1.7" width="0.127" layer="51"/>
+<wire x1="-9.9" y1="-3.1" x2="-9.9" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-9.9" y1="2.5" x2="-9.9" y2="3" width="0.127" layer="21"/>
+<wire x1="-9.9" y1="3" x2="-9.9" y2="4.5" width="0.127" layer="21"/>
+<wire x1="-9.9" y1="2.5" x2="-10.66" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-10.66" y1="2.5" x2="-10.66" y2="3" width="0.127" layer="21"/>
+<wire x1="-10.66" y1="3" x2="-9.9" y2="3" width="0.127" layer="21"/>
+<wire x1="20.1" y1="-3.1" x2="20.1" y2="2.5" width="0.127" layer="21"/>
+<wire x1="20.1" y1="2.5" x2="20.1" y2="3" width="0.127" layer="21"/>
+<wire x1="20.1" y1="3" x2="20.1" y2="4.5" width="0.127" layer="21"/>
+<wire x1="20.1" y1="2.5" x2="19.34" y2="2.5" width="0.127" layer="21"/>
+<wire x1="19.34" y1="2.5" x2="19.34" y2="3" width="0.127" layer="21"/>
+<wire x1="19.34" y1="3" x2="20.1" y2="3" width="0.127" layer="21"/>
+<wire x1="0.1" y1="-3.1" x2="0.1" y2="2.5" width="0.127" layer="21"/>
+<wire x1="0.1" y1="2.5" x2="0.1" y2="3" width="0.127" layer="21"/>
+<wire x1="0.1" y1="3" x2="0.1" y2="4.5" width="0.127" layer="21"/>
+<wire x1="0.1" y1="2.5" x2="-0.66" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-0.66" y1="2.5" x2="-0.66" y2="3" width="0.127" layer="21"/>
+<wire x1="-0.66" y1="3" x2="0.1" y2="3" width="0.127" layer="21"/>
+<wire x1="10.1" y1="-3.1" x2="10.1" y2="2.5" width="0.127" layer="21"/>
+<wire x1="10.1" y1="2.5" x2="10.1" y2="3" width="0.127" layer="21"/>
+<wire x1="10.1" y1="3" x2="10.1" y2="4.5" width="0.127" layer="21"/>
+<wire x1="10.1" y1="2.5" x2="9.34" y2="2.5" width="0.127" layer="21"/>
+<wire x1="9.34" y1="2.5" x2="9.34" y2="3" width="0.127" layer="21"/>
+<wire x1="9.34" y1="3" x2="10.1" y2="3" width="0.127" layer="21"/>
+</package>
 </packages>
 <symbols>
 <symbol name="JACK-1">
@@ -18699,6 +18802,36 @@ Source: amp_227161.pdf</description>
 <connect gate="G$1" pin="NC" pad="10 20"/>
 <connect gate="G$1" pin="SCL" pad="8 18"/>
 <connect gate="G$1" pin="SDA" pad="9 19"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="DG306-5.0-08P" prefix="X">
+<description>&lt;b&gt;DG306-5.0-08P Screw Terminal&lt;/b&gt;&lt;p&gt;</description>
+<gates>
+<gate name="-1" symbol="KL" x="2.54" y="17.78"/>
+<gate name="-2" symbol="KL" x="2.54" y="12.7"/>
+<gate name="-3" symbol="KL" x="2.54" y="7.62"/>
+<gate name="-4" symbol="KL" x="2.54" y="2.54"/>
+<gate name="-5" symbol="KL" x="2.54" y="-2.54"/>
+<gate name="-6" symbol="KL" x="2.54" y="-7.62"/>
+<gate name="-7" symbol="KL" x="2.54" y="-12.7"/>
+<gate name="-8" symbol="KL" x="2.54" y="-17.78"/>
+</gates>
+<devices>
+<device name="" package="DG306-5.0-08P">
+<connects>
+<connect gate="-1" pin="KL" pad="1"/>
+<connect gate="-2" pin="KL" pad="2"/>
+<connect gate="-3" pin="KL" pad="3"/>
+<connect gate="-4" pin="KL" pad="4"/>
+<connect gate="-5" pin="KL" pad="5"/>
+<connect gate="-6" pin="KL" pad="6"/>
+<connect gate="-7" pin="KL" pad="7"/>
+<connect gate="-8" pin="KL" pad="8"/>
 </connects>
 <technologies>
 <technology name=""/>
